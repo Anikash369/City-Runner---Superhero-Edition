@@ -1,0 +1,28 @@
+{
+ "name": "City Runner – Superhero Edition",
+ "short_name": "City Runner",
+ "start_url": "index.html",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#090c1f",
+ "theme_color": "#090c1f",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "assets/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

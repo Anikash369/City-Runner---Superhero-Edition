@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>City Runner – Superhero Edition</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#090c1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id=ld class="s on"><h1>CITY<br>RUNNER</h1><div id=bar><i></i></div><div>Building the city…</div></div>
+<div id=mm class=s style="justify-content:space-between;padding-top:6vh"><div><h1>CITY<br>RUNNER</h1><div style="font-family:Bungee;color:var(--gold);letter-spacing:3px;margin-top:8px">SUPERHERO EDITION</div></div><div class=r style="flex-direction:column"><div id=mb class=c style="flex-direction:row;gap:14px"></div><button id=bs class=y>START GAME</button><button id=bh>SELECT HERO</button><button id=bt class=g>SETTINGS</button><button id=bm class=g></button></div></div>
+<div id=hs class=s style="justify-content:flex-end"><div class=p><h2 id=hn></h2><div id=hd></div><div id=ha style="color:var(--gold);margin:6px 0"></div><div id=hm style="opacity:.7;font-size:12px"></div><div class=r style="margin:8px 0"><button id=hl class="g q">◀</button><button id=hy class=y></button><button id=hx class="g q">▶</button></div><button id=hb>BACK</button></div></div>
+<div id=st class=s><div class=p><h2>SETTINGS</h2><button id=tm class=g></button><button id=tf class=g></button><button id=tt class=g></button><div style="margin:8px 0">Volume<input id=vo type=range min=0 max=1 step=.05 style="width:100%"></div><button id=sb>BACK</button></div></div>
+<div id=hud class=s><div class=r><div class=c><small>SCORE</small><b id=sc>0</b></div><div class=c><small>DISTANCE</small><b id=di>0m</b></div><div class=c><small>COINS</small><b id=cn>0</b></div><div class=c><small>KM/H</small><b id=sp>0</b></div></div><div class=r style="justify-content:space-between"><span class=c id=hr style="flex-direction:row"></span><span class=c id=pw style="flex-direction:row;visibility:hidden"></span><button id=pb class="q g" style="min-width:48px;min-height:44px;padding:6px">II</button></div></div>
+<div id=ps class=s><h2>PAUSED</h2><button id=pr class=y>RESUME</button><button id=pm class=g>MAIN MENU</button></div>
+<div id=go class=s><h1 style="font-size:46px">GAME OVER</h1><div id=gi class=p style="line-height:1.8"></div><button id=gr class=y>RESTART</button><button id=gm class=g>MAIN MENU</button></div>
+<div id=tb><div class=r style="width:auto"><button class=g data-k=l>◀</button><button class=g data-k=r>▶</button></div><div class=r style="width:auto"><button class=g data-k=u>▲</button><button class=g data-k=d>▼</button></div></div>
+<div id=ts></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script></body></html>
